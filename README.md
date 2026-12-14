@@ -53,7 +53,7 @@
 - 🧠 Actively learning **DSA**, **Low-Level Design**, and development frameworks
 - 🧪 Experienced in writing **unit tests** using **Google Test** and adhering to **C++ best practices**
 - 🤝 Open to collaborations on **open-source**, **backend systems**, and **automotive software**
-- 🌐 Portfolio: [https://github.com/ShwetaPatil232]
+- 🌐 Portfolio: [https://shwetapatil-dev-portfolio-xi.vercel.app/]
 
 <br>
 
